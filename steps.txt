@@ -1,0 +1,20 @@
+Установить Webpack и его CLI как зависимости разработки
+npm install --save-dev webpack webpack-cli
+
+Установить плагины и загрузчики
+npm install --save-dev html-webpack-plugin mini-css-extract-plugin css-loader
+
+Для запуска HTTP-сервера из папки dist установить локально сервер
+npm install --save-dev http-server
+
+Создать структуру каталогов и файлов
+
+Заполнить файлы минимальным содержимым (style.css, app.js, index.html, index.js - как точка входа)
+
+Создать конфигурационный файл webpack.config.js
+
+Запустить сборку
+npm run buid
+
+Запустить сервер
+npm start
